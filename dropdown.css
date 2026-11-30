@@ -1,0 +1,38 @@
+:root {
+    --orange: #F68B1F;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.fcz-header-container {
+    display: grid;
+    grid-template-columns: .5fr 1fr;
+    align-items: flex-end;
+}
+
+.fcz-nav-list {
+    display: flex;
+    gap: 16px;
+    padding: 0;
+}
+
+.dropdown-menu {
+    position: absolute;
+    display: none;
+    padding-left: 0;
+    background-color: var(--orange);
+}
+
+.dropdown-menu li {
+    padding-left: 40px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-trigger {
+    cursor: pointer;
+}
