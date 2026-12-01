@@ -1,0 +1,77 @@
+body {
+    background: #F6F3EC;
+    height: 100vh;
+}
+
+#top-nav{
+    width: 100%;
+    background: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#top-right-nav{
+display: flex;
+width: 5rem;
+    > p {
+        font-size: 1.5rem;
+        padding: 1rem;
+        margin: 1rem;
+    }
+}
+
+#Accessability{
+    width: 30%;
+    height: 20%;
+}
+
+
+#Logo{
+    width: 10%;
+    height: 10%;
+}
+
+#nav-content{
+    display: flex;
+    flex-direction: row;
+    > p {
+        font-size: 1.2rem;
+    }
+}
+
+div#nav-content > p {
+    padding: 1rem;
+    margin-left: 1rem;
+}
+
+#Hero {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    height: 50%;
+    background: url(../images/Hero.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    > section{
+        padding: 1rem;
+        margin-left: 5%;
+        > p {
+            height: fit-content;
+            width: fit-content;
+            color: white;
+            font-size: 1rem;
+            align-self: center;
+        }
+
+        > h1 {
+            height: fit-content;
+            width: fit-content;
+            color: white;
+            font-size: 3rem;
+            align-self: center;
+        }
+    }
+}
