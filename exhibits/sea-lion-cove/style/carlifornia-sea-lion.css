@@ -9,11 +9,6 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
-}
-
-#top-nav{
-    display: flex;
-    flex-direction: row;
     > p {
         padding: 1rem;
         margin: 1rem;
@@ -21,9 +16,32 @@ body {
     }
     > img#Accessability {
         width: 2.5rem;
+        margin: 0;
     }
 }
 
+#language {
+    align-self: flex-start;
+    justify-self: flex-end;
+    flex-grow: 1;
+    text-align: right;
+}
+
+#tickets-p {
+    width: fit-content;
+    height: fit-content;
+    margin: 1rem;
+    background: orange;
+    border: 2px solid black;
+}
+
+#membership-p {
+    width: fit-content;
+    height: fit-content;
+    margin: 1rem;
+    background: green;
+    border: 2px solid black;
+}
 
 #Logo{
     width: 10%;
@@ -66,7 +84,7 @@ body {
 }
 
 .card {
-    width: ;
+    width: 25% ;
     height: fit-content;
     background: red;
     padding: 1rem;
@@ -79,4 +97,24 @@ p {
 
 ul > li {
     font-size: 1.5rem;
+}
+
+#General {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    height: 10rem;
+    margin-left: 10%;
+    background: red;
+    > p {
+        background: blue;
+        padding: 0.5rem;
+        justify-content: flex-start;
+        align-self: flex-end;
+    }
+    > h2 {
+        height: fit-content;
+        background: blue;
+        padding: 0.5rem;
+    }
 }
