@@ -11,19 +11,17 @@ body {
     align-items: center;
 }
 
-#top-right-nav{
-display: flex;
-width: 5rem;
+#top-nav{
+    display: flex;
+    flex-direction: row;
     > p {
-        font-size: 1.5rem;
         padding: 1rem;
         margin: 1rem;
+        font-size: 1.2rem;
     }
-}
-
-#Accessability{
-    width: 30%;
-    height: 20%;
+    > img#Accessability {
+        width: 2.5rem;
+    }
 }
 
 
@@ -32,18 +30,6 @@ width: 5rem;
     height: 10%;
 }
 
-#nav-content{
-    display: flex;
-    flex-direction: row;
-    > p {
-        font-size: 1.2rem;
-    }
-}
-
-div#nav-content > p {
-    padding: 1rem;
-    margin-left: 1rem;
-}
 
 #Hero {
     display: flex;
@@ -58,20 +44,39 @@ div#nav-content > p {
     > section{
         padding: 1rem;
         margin-left: 5%;
+        height: fit-content;
         > p {
             height: fit-content;
             width: fit-content;
             color: white;
-            font-size: 1rem;
+            font-size: 1.5rem;
             align-self: center;
+            margin-left: 0.5rem;
         }
 
         > h1 {
             height: fit-content;
             width: fit-content;
             color: white;
-            font-size: 3rem;
+            font-size: 6rem;
             align-self: center;
+            margin: 0;
         }
     }
+}
+
+.card {
+    width: ;
+    height: fit-content;
+    background: red;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+ul > li {
+    font-size: 1.5rem;
 }
