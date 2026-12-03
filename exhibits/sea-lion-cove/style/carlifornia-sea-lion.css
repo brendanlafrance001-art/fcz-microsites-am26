@@ -1,6 +1,11 @@
+:root {
+    --orange: #F68B1F;
+}
+
 body {
     background: #F6F3EC;
     height: 100vh;
+    margin: 0;
 }
 
 #top-nav{
@@ -21,7 +26,7 @@ body {
     > ul{
         display: flex;
         flex-direction: row;
-        > li {
+        & li {
             list-style-type: none;
             margin: 1rem;
             padding: 1rem;
@@ -57,29 +62,6 @@ body {
     height: 10%;
 }
 
-#General {
-    display: flex;
-    flex-direction: row;
-    width: 80%;
-    height: 10rem;
-    margin-left: 10%;
-    background: red;
-    > p {
-        background: blue;
-        padding: 0.5rem;
-        justify-content: flex-start;
-        align-self: flex-end;
-    }
-    > h2 {
-        height: fit-content;
-        background: blue;
-        padding: 0.5rem;
-    }
-}
-
-:root {
-    --orange: #F68B1F;
-}
 
 
 .dropdown-menu::before {
@@ -123,7 +105,9 @@ body {
 
 .dropdown-menu li:first-of-type{
     margin-top: 18px;
+    
 }
+
 
 
 .dropdown:hover .dropdown-menu, .dropdown.active .dropdown-menu {
@@ -139,7 +123,6 @@ body {
 .dropdown {
     display: inline-block;
     position: relative;
-    font-size: 1.2rem;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
 }
@@ -171,6 +154,26 @@ body {
 
 /* Everything that is NOT the Nav bar */
 
+#General {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    height: 10rem;
+    margin-left: 10%;
+    background: red;
+    > p {
+        background: blue;
+        padding: 0.5rem;
+        justify-content: flex-start;
+        align-self: flex-end;
+    }
+    > h2 {
+        height: fit-content;
+        background: blue;
+        padding: 0.5rem;
+    }
+}
+
 #Hero {
     display: flex;
     flex-direction: row;
@@ -180,7 +183,6 @@ body {
     background: url(../images/Sea-Lion-Hero.png);
     background-size: cover;
     background-repeat: no-repeat;
-
     > section{
         padding: 1rem;
         margin-left: 5%;
