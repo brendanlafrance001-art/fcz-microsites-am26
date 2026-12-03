@@ -30,3 +30,6 @@ body {
     padding-bottom: 9rem;
 }
 
+.hero-banner h1 {
+    margin-top: 0;
+}
