@@ -154,25 +154,6 @@ body {
 
 /* Everything that is NOT the Nav bar */
 
-#General {
-    display: flex;
-    flex-direction: row;
-    width: 80%;
-    height: 10rem;
-    margin-left: 10%;
-    background: red;
-    > p {
-        background: blue;
-        padding: 0.5rem;
-        justify-content: flex-start;
-        align-self: flex-end;
-    }
-    > h2 {
-        height: fit-content;
-        background: blue;
-        padding: 0.5rem;
-    }
-}
 
 #Hero {
     display: flex;
@@ -195,7 +176,7 @@ body {
             align-self: center;
             margin-left: 0.5rem;
         }
-
+        
         > h1 {
             height: fit-content;
             width: fit-content;
@@ -207,8 +188,54 @@ body {
     }
 }
 
+#General {
+    display: flex;
+    flex-direction: row;
+    width: 60%;
+    height: 10rem;
+    margin-left: 20%;
+    padding: 1rem;
+    background: #E3F6FD;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    border: 3px solid #9BC3D1;
+    > p {
+        margin: 0.5rem;
+        justify-content: flex-start;
+        align-self: flex-end;
+    }
+    > h2 {
+        margin: 0.5rem;
+        font-size: 2rem;
+
+    } 
+}
+
+#general-Information {
+    align-self: flex-start;
+    justify-self: center;
+    height: fit-content;
+    order: 2;
+    flex-grow: 1;
+    text-align: center;
+}
+
+#Location-Container {
+    align-self: flex-end;
+    justify-self: flex-end;
+    height: fit-content;
+    order: 1;
+}
+
+#Habitat-container{
+    align-self: flex-end;
+    justify-self: flex-start;
+    height: fit-content;
+    order: 3;
+}
+
 .card {
-    width: 25% ;
+    width: 75% ;
     height: fit-content;
     background: red;
     padding: 1rem;
@@ -225,4 +252,13 @@ ul > li {
     font-size: 1.2rem;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
+}
+
+.body.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.Rounded-Blue-Box{
+    background: blue;
 }
