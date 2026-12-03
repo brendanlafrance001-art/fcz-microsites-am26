@@ -28,3 +28,7 @@ body {
     background-image: url(../assets/stingray-bay-bg.png);
     background-size: cover;
 }
+
+.hero-banner h1 {
+    margin-top: 0;
+}
