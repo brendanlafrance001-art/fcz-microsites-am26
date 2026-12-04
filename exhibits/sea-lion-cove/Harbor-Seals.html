@@ -3,81 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harbor Seals</title>
-    <link rel="stylesheet" href="">
+    <title>California Sea Lion</title>
+    <link rel="stylesheet" href="style/harbor-seals.css">
 </head>
 <body>
     <nav id="top-nav">
-        <img src="images/Fresno Chaffee Zoo Eye Logo.png" alt="Fresno Chaffee Zoo With a Tiger Eye" id ="Nav-Logo" width = "10%">
-        <div id="nav-content"> 
-            <p>VISIT</p>
-            <p>ANIMALS</p>
-            <p>EVENTS</p>
-            <p>CONSERVATION</p>
-            <p>LEARNING</p>
-            <p>SUPPORT</p>
-            <p>BLOG</p>
-        </div>
+        <img src="../../universal/assets/Fresno Chaffee Zoo Eye Logo.png" alt="Fresno Chaffee Zoo With a Tiger Eye" id ="Logo" width = "10%">
+        <!-- <div id="nav-content">  -->
+        <ul>
+            <li>VISIT</li>
+            <li class="dropdown">
+                <span>ANIMALS</span>
+                <ul class="dropdown-menu">
+                  <span>OUR EXHIBITS</span>
+                  <li><a href="../sea-lion-cove/index.html">SEA LION COVE</a></li>
+                  <li><a href="../stingray-bay/index.html">STINGRAY BAY</a></li>
+                  <li><a href="index.html">ROO WALKABOUT</a></li>
+                </ul>
+              </li>  
+            <li>EVENTS</li>
+            <li>CONSERVATION</li>
+            <li>LEARNING</li>
+            <li>SUPPORT</li>
+            <li>BLOG</li>
+        </ul>
+        <!-- </div> -->
 
-        <div>
-            <img src="images/Accessibility.png" alt="Accessibility">
-            <p id="tickets-p">TICKETS</p>
-            <p id="membership-P">MEMBERSHIP</p>
-            <p id="language">LANGUAGE</p>
-        </div>
+        <!-- <section id="top-right-nav"> -->
+            <img src="../../universal/assets/Accessability.png" alt="Accessability" id="Accessability">
+            <ul>
+                <li id="tickets-p">TICKETS</li>
+                <li id="membership-p">MEMBERSHIP</li>
+                <li id="language">LANGUAGE</li>
+            </ul>
+        <!-- </section> -->
     </nav>
-    <div>
-        <!--Make the image "images/image.png" into the background image of the div-->
-        <div>
-            <p>Home > Animals > Harbor Seals</p>
-            <h1 id="California-Sea-Lion">Harbor Seals</h1>
-            <img src="images/Harbor Seal in Blue Coastal Waters.png" alt="Harbor Seal in Blue Costal Water" id="Hero-Image" width="100%">
-        </div>
+    <div id="Hero">
+        <section id="section-hero-content">
+            <p>Home > Animals > Sea Lion Cove</p>
+            <h1 id="California-Sea-Lion">California Sea Lion</h1>
+        </section>
     </div>
-    <h2 id="general-Information">General Information</h2>
-    <h2 id="location">Location</h2>
-    <p>Western Coast of North and Central America</p>
-    <h2 id="habitat">Habitat</h2>
-    <p>Costal bays, Harbors, lagoons and river mouths</p>
+    <section id="General">
+        <h2 id="general-Information">General Information</h2>
 
-    <!--These Cards Will Hold Card Images of the animal-->
-    <div class="card" id="image-card"></div>
-    <div class="card" id="image-card"></div>
+        <div id="Location-Container">
+            <h2 id="location">Location</h2>
+            <p>Western Coast of North and Central America</p>
+        </div>
 
-    <!--Body Content Cards-->
+        <div id="Habitat-container">
+            <h2 id="habitat">Habitat</h2>
+            <p>Costal bays, Harbors, lagoons and river mouths</p>
+        </div>
+    </section>
     <div class="body content">
         <div class="card" id="Kingdom">
-            <ul>
-                <li><b>Scientific name:</b>Phoca Vitulina</li>
-                <li><b>Taxonomy:</b>
-                    <ul>
-                        <li>class: Mammalia</li>
-                        <li>Order: Carnivora</li>
-                        <li>Family: Phocidae</li>
-                    </ul>
-                </li>
-                <li><b>IUCN conservation status:</b>Least Concern</li>
-            </ul>
+            <img src="images/Sea-Lion-Cove.jpg" alt="Seal jumping out of the water">
+            <section class="Rounded-Blue-Box">
+                <ul>
+                    <li><b>Scientific name:</b>Phoca Vitulina</li>
+                    <li><b>Taxonomy:</b>
+                        <ul>
+                            <li>class: Mammalia</li>
+                            <li>Order: Carnivora</li>
+                            <li>Family: Phocidae</li>
+                        </ul>
+                    </li>
+                    <li><b>IUCN conservation status:</b>Least Concern</li>
+                </ul>
+            </section>
+        </div>
+        <div class="card information">
+            <div class="information content">
+                <ul>
+                    <li><b>Diet:</b> Fish, Squid, Crustaceans, and other locally available marine prey.</li>
+                    <li><b>Movement:</b> The hind flippers and rear portion of the body provide major swimming propulsion.</li>
+                    <li><b>Behavior:</b> Less Vocal than sea lions, often resting quietly on rocks or beaches in smaller groups.</li>
+                    <li><b>Adaptation:</b> They can close their nostrils while diving and use sensitive whiskers to detect movement in the water.</li>
+                </ul>
+            </div>
         </div>
         <div class="card">
-            <ul>
-                <li><b>Diet:</b>Fish, Squid, Crustaceans, and other locally available marine prey.</li>
-                <li><b>Movement:</b>The hind flippers and rear portion of the body provide major swimming propulsion.</li>
-                <li><b>Behavior:</b>Less Vocal than sea lions, often resting quietly on rocks or beaches in smaller groups.</li>
-                <li><b>Adaptation:</b>They can close their nostrils while diving and use sensitive whiskers to detect movement in the water.</li>
-            </ul>
-        </div>
-        <div class="card">
-            <h3>About This animal</h3>
-            <p>
-                California Sea lions occur along the pacific coast of North America. They are eared seals, which means they have visible external ear flaps. 
-                Unlike true seals, they can rotate their hind flippers forward beneath the body, allowing them to move relatively effectively on land.
-            </p>
+            <section class="Rounded-Blue-Box">
+                <h3>About This animal</h3>
+                <p>
+                    California Sea lions occur along the pacific coast of North America. They are eared seals, which means they have visible external ear flaps. 
+                    Unlike true seals, they can rotate their hind flippers forward beneath the body, allowing them to move relatively effectively on land.
+                </p>
+            </section>
+            <img src="images/Sea-Lion-In-Water.jpg" alt="Seal jumping out of the water">
         </div>
     </div>
-    <footer id="FCZ-footer">
+    <footer>
         <div id="column Left">
-            <img src="images/Fresno Chaffee Zoo Eye Logo.png" alt="Fresno Chaffee Zoo With a Tiger Eye" id ="footer-logo" width = "10%">
+            <img src="../../uni. images/Fresno Chaffee Zoo Eye Logo.png" alt="Fresno Chaffee Zoo With a Tiger Eye" id ="footer-logo" width = "10%">
             <p><b>Fresno Chaffee Zoo</b></p>
             <p><b>894 West Belmont Ave.</b></p>
             <p><b>Fresno, California 93728</b></p>
@@ -106,23 +126,23 @@
                         <input type="text" id="first-name" name="first-name" placeholder="First Name">
                     </label>
                 </div>
-                <div class="signup last-name">
+                <div class="signup-last-name">
                     <label for="last-name">
                         <input type="text" id="last-name" name="last-name" placeholder="Last Name">
                 </div>
-                <div class="signup phone-number-area">
+                <div class="signup-phone-number-area">
                     <label for="phone-number-area">
                         <input type="text" id="phone-number-area" name="phone-number-area" placeholder="(###)">
                 </div>
-                <div class="signup phone-number-prefix">
+                <div class="signup-phone-number-prefix">
                     <label for="phone-number-area">
                         <input type="text" id="phone-number-prefix" name="phone-number-prefix" placeholder="###">
                 </div>
-                <div class="signup phone-line-number">
+                <div class="signup-phone-line-number">
                     <label for="phone-line-number">
                         <input type="text" id="phone-line-number" name="phone-line-number" placeholder="###">
                 </div>
-                <div class="signup email">
+                <div class="signup-email">
                     <label for="email">
                         <input type="text" id="email" name="email" placeholder="email">
                 </div>
@@ -130,4 +150,5 @@
         </form>
     </footer>
 </body>
+<script src="../../universal/toggle.js"></script>
 </html>
