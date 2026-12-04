@@ -1,5 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 :root {
     --orange: #F68B1F;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+      
 }
 
 body {
@@ -237,20 +245,19 @@ body {
 .card {
     width: 75% ;
     height: fit-content;
-    background: red;
     padding: 1rem;
-    margin: 1rem;
+    & p{
+        margin: 1rem;
+    }
 }
 
 p {
     font-size: 1.2rem;
-    font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
 }
 
 ul > li {
     font-size: 1.2rem;
-    font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
 }
 
@@ -260,5 +267,43 @@ ul > li {
 }
 
 .Rounded-Blue-Box{
-    background: blue;
+    background: #E3F6FD;
+    border: 3px solid #9BC3D1;
+    display: flex;
+    flex-direction: column;
+    > h3 {
+        margin-top: 0;
+        margin-bottom: 0;
+        margin-left: 1rem;
+        font-size: 2rem;
+    }
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    padding: 1rem;
+    align-items: center;
+   & img {
+    margin: 1.5rem;
+   }
+}
+
+div.information.content{
+    background: #E3F6FD;
+    border: 3px solid #9BC3D1;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    font-size: 1.5rem;
+    /* height: fit-content; */
+    /* flex-grow: 1; */
+    & ul {
+        line-height: 2em;
+        flex-grow: 1;
+        & li:not(:first-of-type) {
+            margin-top: 1rem;
+        }
+    }
 }
