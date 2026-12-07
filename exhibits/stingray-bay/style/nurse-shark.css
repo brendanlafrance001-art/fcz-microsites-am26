@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --orange: #F68B1F;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+      
+}
+
+body {
+    background: #F6F3EC;
+    height: 100vh;
+    margin: 0;
+}
+
+#top-nav{
+    width: 100%;
+    background: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    > p {
+        padding: 1rem;
+        margin: 1rem;
+        font-size: 1.2rem;
+    }
+    > img#Accessability {
+        width: 2.5rem;
+        margin: 0;
+    }
+    > ul{
+        display: flex;
+        flex-direction: row;
+        & li {
+            list-style-type: none;
+            margin: 1rem;
+            padding: 1rem;
+        }
+    }
+}
+
+#language {
+    align-self: flex-start;
+    justify-self: flex-end;
+    flex-grow: 1;
+    text-align: right;
+}
+
+#tickets-p {
+    width: fit-content;
+    height: fit-content;
+    margin: 1rem;
+    background: orange;
+    border: 2px solid black;
+}
+
+#membership-p {
+    width: fit-content;
+    height: fit-content;
+    margin: 1rem;
+    background: green;
+    border: 2px solid black;
+}
+
+#Logo{
+    width: 10%;
+    height: 10%;
+}
+
+
+
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  right: 0;
+  height: 15px;
+  background: transparent;
+}
+
+
+.dropdown-menu {
+    display: flex;
+    position: absolute;
+    top: 100% ;
+    left: 0;
+    display: none;
+    min-width: 220px;
+    width: max-content;
+    padding: 15px 20px;
+    margin-top: 10px;
+    margin-left: -10px;
+    background-color: var(--orange);
+}
+
+
+.dropdown-menu li {
+    padding-left: 25px;
+}
+
+
+.dropdown-menu a:hover, span:hover {
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+}
+
+
+.dropdown-menu li:first-of-type{
+    margin-top: 18px;
+    
+}
+
+
+
+.dropdown:hover .dropdown-menu, .dropdown.active .dropdown-menu {
+    display: block;
+}
+
+
+.dropdown > span {
+    cursor: pointer;
+}
+
+
+.dropdown {
+    display: inline-block;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+.dropdown li {
+  margin-bottom: 18px;
+}
+
+
+.dropdown a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+.fcz-nav-list a, span {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    transition: 200ms ease-in-out;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+}
+
+
+.dropdown > span:hover {
+    text-decoration-color: #F68B1F;
+}
+
+/* Everything that is NOT the Nav bar */
+
+
+#Hero {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    height: 50%;
+    background: url(../images/nurse-shark-hero.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    > section{
+        padding: 1rem;
+        margin-left: 5%;
+        height: fit-content;
+        > p {
+            height: fit-content;
+            width: fit-content;
+            color: white;
+            font-size: 1.5rem;
+            align-self: center;
+            margin-left: 0.5rem;
+        }
+        
+        > h1 {
+            height: fit-content;
+            width: fit-content;
+            color: white;
+            font-size: 6rem;
+            align-self: center;
+            margin: 0;
+        }
+    }
+}
+
+#General {
+    display: flex;
+    flex-direction: row;
+    width: 60%;
+    height: 10rem;
+    margin-left: 20%;
+    padding: 1rem;
+    background: #E3F6FD;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    border: 3px solid #9BC3D1;
+    > p {
+        margin: 0.5rem;
+        justify-content: flex-start;
+        align-self: flex-end;
+    }
+    > h2 {
+        margin: 0.5rem;
+        font-size: 2rem;
+
+    } 
+}
+
+#general-Information {
+    align-self: flex-start;
+    justify-self: center;
+    height: fit-content;
+    order: 2;
+    flex-grow: 1;
+    text-align: center;
+}
+
+#Location-Container {
+    align-self: flex-end;
+    justify-self: flex-end;
+    height: fit-content;
+    order: 1;
+}
+
+#Habitat-container{
+    align-self: flex-end;
+    justify-self: flex-start;
+    height: fit-content;
+    order: 3;
+}
+
+.card {
+    width: 75% ;
+    height: fit-content;
+    padding: 1rem;
+    & p{
+        margin: 1rem;
+    }
+}
+
+p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+ul > li {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.body.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.Rounded-Blue-Box{
+    background: #E3F6FD;
+    border: 3px solid #9BC3D1;
+    display: flex;
+    flex-direction: column;
+    > h3 {
+        margin-top: 0;
+        margin-bottom: 0;
+        margin-left: 1rem;
+        font-size: 2rem;
+    }
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    padding: 1rem;
+    align-items: center;
+   & img {
+    margin: 1.5rem;
+   }
+}
+
+div.information.content{
+    background: #E3F6FD;
+    border: 3px solid #9BC3D1;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    font-size: 1.5rem;
+    /* height: fit-content; */
+    /* flex-grow: 1; */
+    & ul {
+        line-height: 2em;
+        flex-grow: 1;
+        & li:not(:first-of-type) {
+            margin-top: 1rem;
+        }
+    }
+}
