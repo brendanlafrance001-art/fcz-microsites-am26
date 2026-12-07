@@ -31,3 +31,7 @@ body {
     padding-bottom: 35.7rem;
     padding-right: 1rem; ;
 }
+
+.hero-banner h1 {
+    margin-top: 0;
+}
