@@ -29,8 +29,9 @@ body {
 
 .bg {
     background-image: url(../assets/roo-walkabout-bg.png);
-    background-size: cover;
-    padding-bottom: 9rem;
+    background-size: 100% auto; 
+    background-repeat: no-repeat;
+    padding-bottom: 60rem;
 }
 
 /* MAIN BODY */
@@ -65,9 +66,26 @@ body {
     height: 100%;
 }
 
-.card-columns {}
+.animals h2 {
+    display: grid;
+    justify-content: center;
+    padding-top: 10rem;
+    font-size: 5rem;
+    margin-top: 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, .1fr);
+    list-style: none;
+    .card1 {
+        grid-column: span 2;
+    }
+}
 
 /*Footer Content*/
+
 footer{
     margin: 0;
     background: orange;
