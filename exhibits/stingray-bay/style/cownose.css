@@ -307,21 +307,3 @@ div.information.content{
         }
     }
 }
-
-
-footer{
-    background: rgb(241, 156, 0);
-}
-
-#column-left{
-    background:blue;
-    display: inline-block;
-
-}
-#column-middle{
-    background: red;
-}
-.signup-first-name{
-    background: green;
-}
-
