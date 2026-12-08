@@ -58,7 +58,7 @@ body {
     height: fit-content;
     margin: 1rem;
     background: green;
-    border: 2px solid black;
+    border-bottom: 5px solid black;
 }
 
 #Logo{
