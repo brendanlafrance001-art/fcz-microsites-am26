@@ -27,11 +27,14 @@ body {
     }
 }
 
-.bg {
-    background-image: url(../assets/roo-walkabout-bg.png);
-    background-size: 100% auto; 
+.bg::before {
+    content: "";
+    display: block;
+    background-image: url(../assets/roobgtop.png);
+    width: 100%;
+    height: 10rem;
     background-repeat: no-repeat;
-    padding-bottom: 60rem;
+    background-size:cover ;
 }
 
 /* MAIN BODY */
@@ -47,7 +50,7 @@ body {
 }
 
 .columnleft {
-    margin-left: 2rem;
+    margin-left: 8rem;
     > h2 {
         font-size: 5rem;
     }    
@@ -60,7 +63,7 @@ body {
     }
 }
 
-.card {
+.carddeco {
     padding-left: 4rem;
     width: 75%;
     height: 100%;
@@ -79,8 +82,19 @@ body {
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(3, .1fr);
     list-style: none;
-    .card1 {
+    align-items: center;
+    padding-left: 11rem;
+    padding-right: 11rem;
+    row-gap: 15rem;
+    .card:first-of-type {
         grid-column: span 2;
+        img {
+            width: 100%;
+        }
+    }
+
+    img {
+        width: 95%;
     }
 }
 
