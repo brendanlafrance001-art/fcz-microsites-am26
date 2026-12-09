@@ -1,0 +1,6 @@
+body{
+    background-image: url(Mr\ Fast.webp);
+    background-size: cover;        /* Ensures full-screen coverage */
+  background-position: center;   /* Centers the image */
+  background-repeat: no-repeat;  /* Prevents tiling */
+}
