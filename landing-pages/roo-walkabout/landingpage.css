@@ -120,25 +120,45 @@ body {
 
 .card {
     position: relative;
-    p {
-        display: block;
-        opacity: 0;
-        top: 40%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        position: absolute;
-        text-decoration: none;
-        color: white;
-        font-size: 8rem;
-        transition: 200ms;
-    }
-    > a:hover p {
-        backdrop-filter: blur(2px);
-        opacity: 1;
-    }
-        
-
 }
+
+.card img {
+    width: 100%;
+    display: block;
+    transition: filter 200ms ease;
+}
+
+.card p {
+    display: block;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-decoration: none;
+    color: white;
+    font-size: 4rem;
+    text-align: center;
+    margin: 0;
+    transition: opacity 200ms ease;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.card > a {
+    display: block;
+    position: relative;
+}
+
+.card > a:hover img {
+    filter: blur(5px);
+}
+
+.card > a:hover p {
+    opacity: 1;
+}
+
+
 
 /*Footer Content*/
 
