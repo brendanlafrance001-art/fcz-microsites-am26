@@ -26,7 +26,7 @@ body {
     }
     > p {
         font-size: 1.5rem;
-        margin-top: -7rem;
+        margin-top: -6rem;
         margin-left: 6.5rem;
         font-weight: 100;
     }
@@ -228,7 +228,7 @@ div#column-middle{
             margin-top: 3rem;
         }
         > p {
-            margin-top: -5rem;
+            margin-top: -4rem;
         }
     }
 
@@ -255,7 +255,7 @@ div#column-middle{
         }
         > p {
             font-size: 1.2rem;
-            margin-top: -2.5rem;
+            margin-top: -2rem;
             margin-left: 2.3rem;
         }
     }
