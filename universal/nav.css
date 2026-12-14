@@ -148,3 +148,25 @@ body {
 #Accessability {
     padding-left: 3rem;
 }
+
+/* TABLET STUFF (ipads + surface) */
+
+@media (max-width: 1500px) {
+    #top-nav {
+        margin: 1rem;
+        width: auto;
+        flex-wrap: wrap;
+        > ul {
+            padding-left: 1rem;
+            & li:not(.dropdown-menu li) {
+                margin: .3rem;
+                padding: .5rem;
+                font-size: 1rem;
+            }
+        }
+    }
+
+    #Accessability {
+        padding-left: 1rem;
+    }
+}
