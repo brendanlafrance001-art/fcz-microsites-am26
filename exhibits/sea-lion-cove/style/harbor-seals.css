@@ -372,3 +372,32 @@ div#column-middle{
         align-self: center;
     }
 }
+
+div.submit{
+    background: black;
+    height: fit-content;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    > p {
+        margin: 0;
+        color: white;
+        font-size: 1.2rem;
+    }
+}
+
+div.submit:hover{
+    background: black;
+    height: fit-content;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    > p {
+        margin: 0;
+        color: white;
+        font-size: 1.2rem;
+    }
+}
